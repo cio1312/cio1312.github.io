@@ -7,20 +7,11 @@
 <meta name="description" content="Party speaker rental in North Goa. JBL PartyBox 120 from ₹1,000 a night, PartyBox 520 from ₹2,000, DBR15 PA from ₹3,000. Delivery and setup included. WhatsApp to check your date.">
 <meta name="theme-color" content="#0d5a46">
 <!--
-  Caleb Sound Rentals, one page site. Drop this file and an images/ folder
-  into the repo root.
+  Caleb Sound Rentals, one page site. Single file, no dependencies.
 
-  REPLACE BEFORE PUBLISHING (every placeholder is in square brackets):
-  1. Photos: put your own files next to this page as
-     images/setup-1.jpg, images/setup-2.jpg, images/setup-3.jpg
-     and rewrite each alt="" to describe what that photo shows.
-  2. [YOUR-DOMAIN] in the structured data near the bottom of this file:
-     the real site address once GitHub Pages is live, for example
-     https://calebsoundrentals.github.io (no trailing slash on the domain part).
-  3. [HH:MM] in the "openingHours" line: your real opening and closing time,
-     for example "Mo-Su 09:00-21:00". Do not copy the 24 hours showing on the
-     Google listing unless you really answer at 3am.
-  Once the site is live you can also uncomment the canonical link below.
+  STILL TO DO: [HH:MM] in the "openingHours" line near the bottom - your real
+  opening and closing time, for example "Mo-Su 09:00-21:00". Do not copy the
+  24 hours showing on the Google listing unless you really answer at 3am.
 -->
 <link rel="canonical" href="https://cio1312.github.io/">
 <style>
@@ -44,7 +35,6 @@
     line-height:1.6;
     padding-bottom:calc(4.6rem + env(safe-area-inset-bottom));
   }
-  img{display:block;max-width:100%;height:auto;background:var(--soft)}
   .wrap{width:100%;max-width:42rem;margin:0 auto;padding:0 1rem}
   a{color:var(--brand-dark)}
   a:focus-visible{outline:3px solid #a35b00;outline-offset:2px}
@@ -54,7 +44,6 @@
   h2{font-size:1.18rem;line-height:1.3;margin:2.1rem 0 .5rem}
   p{margin:0 0 .9rem}
   .lede{font-size:1.06rem;margin-bottom:0}
-  figure{margin:1.1rem 0 0}
   table{width:100%;border-collapse:collapse;margin:.6rem 0 .5rem}
   th,td{padding:.65rem .2rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
   thead th{font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);border-bottom:2px solid var(--line)}
@@ -62,6 +51,8 @@
   tbody td,tfoot td{text-align:right;white-space:nowrap;font-weight:700}
   thead th:last-child{text-align:right}
   .note{color:var(--muted);font-size:.95rem;margin-top:.25rem}
+  .faq h3{font-size:1rem;margin:1.5rem 0 .3rem}
+  .faq p{margin:0 0 .6rem}
   ul,ol{padding-left:1.15rem;margin:0 0 1rem}
   li{margin-bottom:.45rem}
   .towns{list-style:none;padding:0;margin:.6rem 0 1rem;display:flex;flex-wrap:wrap;gap:.4rem}
@@ -122,12 +113,6 @@
         </tbody>
       </table>
       <p class="note">Delivery and setup included in all four.</p>
-      <!-- IMAGE 1 OF 3
-           Replace with your own photo at images/setup-1.jpg
-           and rewrite the alt text to describe that photo. -->
-      <figure>
-        <img src="images/setup-1.jpg" alt="Party speaker set up on a terrace in North Goa, ready for an evening party" width="1200" height="900" decoding="async">
-      </figure>
     </section>
 
     <section aria-labelledby="anjuna">
@@ -188,12 +173,22 @@
         <li>We deliver and set up before your event starts.</li>
         <li>We collect the gear after the event.</li>
       </ol>
-      <!-- IMAGE 2 OF 3
-           Replace with your own photo at images/setup-2.jpg
-           and rewrite the alt text to describe that photo. -->
-      <figure>
-        <img src="images/setup-2.jpg" alt="Two PA tops on stands with a mixer and microphones set up for a party" width="1200" height="900" loading="lazy" decoding="async">
-      </figure>
+    </section>
+
+    <section aria-labelledby="faq">
+      <h2 id="faq">Common questions</h2>
+      <div class="faq">
+        <h3>How much does it cost to hire a party speaker?</h3>
+        <p>₹1,000 a night for a JBL PartyBox 120, ₹2,000 for a JBL PartyBox 520, ₹3,000 for two DBR15 tops, and ₹3,500 for two DBR15 tops with microphones and a mixer.</p>
+        <h3>Is delivery and setup included?</h3>
+        <p>Yes. Delivery and setup are included in all four hire options, and we collect the gear after your event.</p>
+        <h3>Do you supply microphones and a mixer?</h3>
+        <p>Yes. Two DBR15 tops with microphones and a mixer are ₹3,500 a night, for events that need speeches as well as music.</p>
+        <h3>Which towns do you cover?</h3>
+        <p>Anjuna, Vagator, Assagao, Siolim, Morjim and Calangute, and we also deliver to Ashwem, Arambol, Candolim, Baga, Porvorim, Mapusa, Panjim, Nerul, Reis Magos, Aldona, Moira and Bastora.</p>
+        <h3>How do I book?</h3>
+        <p>Message us on WhatsApp with the date and the venue, or the town if it is a house. We check what is free for that night, confirm the price, then deliver and set up before your event starts.</p>
+      </div>
     </section>
 
     <section aria-labelledby="contact">
@@ -213,13 +208,8 @@
         <li><a href="https://www.google.com/maps/search/?api=1&query=Caleb%20Sound%20Rentals%2C%2021A%20Birmottem%2C%20Bastora%2C%20Bardez%2C%20Goa%20403507">Find us on Google Maps</a></li>
         <li>Phone: <a href="tel:+917744022653">077440 22653</a>, same number on WhatsApp</li>
         <li>Instagram: <a href="https://www.instagram.com/caleb.sound.rent/">@caleb.sound.rent</a></li>
+        <li>Email: <a href="mailto:valenciofernandesryan@gmail.com">valenciofernandesryan@gmail.com</a></li>
       </ul>
-      <!-- IMAGE 3 OF 3
-           Replace with your own photo at images/setup-3.jpg
-           and rewrite the alt text to describe that photo. -->
-      <figure>
-        <img src="images/setup-3.jpg" alt="Speaker and microphone setup lit up at night during a house party in Goa" width="1200" height="900" loading="lazy" decoding="async">
-      </figure>
     </section>
 
   </div>
@@ -245,11 +235,7 @@
   "description": "Party speaker and PA system hire in North Goa. JBL PartyBox 120 and PartyBox 520, and pairs of DBR15 tops with microphones and mixer. Delivery and setup included.",
   "url": "https://cio1312.github.io/",
   "telephone": "+917744022653",
-  "image": [
-    "https://cio1312.github.io/images/setup-1.jpg",
-    "https://cio1312.github.io/images/setup-2.jpg",
-    "https://cio1312.github.io/images/setup-3.jpg"
-  ],
+  "email": "valenciofernandesryan@gmail.com",
   "priceRange": "₹1,000 to ₹3,500 per night",
   "currenciesAccepted": "INR",
   "address": {
@@ -296,6 +282,55 @@
       {"@type": "Offer", "priceCurrency": "INR", "price": "3500", "itemOffered": {"@type": "Service", "name": "Two DBR15 tops with microphones and mixer, per night"}}
     ]
   }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does it cost to hire a party speaker?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "₹1,000 a night for a JBL PartyBox 120, ₹2,000 for a JBL PartyBox 520, ₹3,000 for two DBR15 tops, and ₹3,500 for two DBR15 tops with microphones and a mixer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is delivery and setup included?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Delivery and setup are included in all four hire options, and we collect the gear after your event."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you supply microphones and a mixer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Two DBR15 tops with microphones and a mixer are ₹3,500 a night, for events that need speeches as well as music."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which towns do you cover?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Anjuna, Vagator, Assagao, Siolim, Morjim and Calangute, and we also deliver to Ashwem, Arambol, Candolim, Baga, Porvorim, Mapusa, Panjim, Nerul, Reis Magos, Aldona, Moira and Bastora."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I book?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Message us on WhatsApp with the date and the venue, or the town if it is a house. We check what is free for that night, confirm the price, then deliver and set up before your event starts."
+      }
+    }
+  ]
 }
 </script>
 
