@@ -198,6 +198,17 @@
   var head=document.querySelector('.site-head');
   function stuck(){ if(head){ head.classList.toggle('is-stuck', window.scrollY>8); } }
   stuck(); window.addEventListener('scroll',stuck,{passive:true});
+  var vids=[].slice.call(document.querySelectorAll('video[autoplay]'));
+  if(vids.length&&'IntersectionObserver' in window){
+    var vio=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        var v=e.target;
+        if(e.isIntersecting){ var p=v.play(); if(p&&p.catch){p.catch(function(){});} }
+        else if(!v.paused){ v.pause(); }
+      });
+    },{threshold:.2});
+    vids.forEach(function(v){vio.observe(v);});
+  }
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var items=[].slice.call(document.querySelectorAll('.reveal'));
   if(reduce||!('IntersectionObserver' in window)){
